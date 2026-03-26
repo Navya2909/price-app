@@ -1,0 +1,46 @@
+<nav class="navbar">
+  <div class="logo">
+    <span class="price">price</span><span class="wise">wise</span>
+  </div>
+
+  <ul class="nav-links">
+    <li>
+      <a
+        routerLink="/home"
+        fragment="hero"
+        routerLinkActive="active"
+        [routerLinkActiveOptions]="{ exact: true }"
+      >
+        Home
+      </a>
+    </li>
+
+    <li>
+      <a routerLink="/home" fragment="about">About</a>
+    </li>
+
+    <li>
+      <a routerLink="/home" fragment="categories">Categories</a>
+    </li>
+
+    <li>
+      <a routerLink="/home" fragment="deals">Deals</a>
+    </li>
+
+    <!-- ✅ SHOW ONLY AFTER LOGIN -->
+    <li *ngIf="authService.isLoggedIn">
+      <a routerLink="/dashboard" routerLinkActive="active">
+        Dashboard
+      </a>
+    </li>
+  </ul>
+
+  <!-- ✅ SHOW ONLY BEFORE LOGIN -->
+  <button
+    class="login-btn"
+    *ngIf="!authService.isLoggedIn"
+    routerLink="/login"
+  >
+    Login →
+  </button>
+</nav>

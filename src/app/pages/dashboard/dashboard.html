@@ -1,0 +1,43 @@
+<div class="dashboard-container">
+
+  <!-- Header -->
+  <div class="dashboard-header">
+    <h2>Welcome Back 👋</h2>
+    <div class="header-actions">
+      <button class="add-btn" routerLink="/categories">
+        + Search
+      </button>
+      <button class="logout-btn" (click)="logout()">
+        Logout
+      </button>
+    </div>
+  </div>
+
+  <!-- Favorites Section -->
+  <hr />
+  <h2>Your Favorites</h2>
+
+  <div *ngIf="favorites.length === 0">
+    No favorites added yet.
+  </div>
+
+  <div *ngFor="let fav of favorites" class="product-card">
+
+    <img [src]="fav.image" width="120" />
+
+    <h3>{{ fav.name }}</h3>
+    <p>{{ fav.store }}</p>
+    <p>₹{{ fav.price }}</p>
+
+    <button (click)="removeFavorite(fav)">
+      ❌ Remove
+    </button>
+
+    <!-- ✅ NEW BUY BUTTON -->
+    <button (click)="buyFromDashboard(fav)">
+      🛒 Buy Now
+    </button>
+
+  </div>
+
+</div>

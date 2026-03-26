@@ -1,0 +1,108 @@
+.about-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px;
+  gap: 60px;
+  background: #ffffff;
+}
+
+/* LEFT SIDE */
+.about-left {
+  max-width: 55%;
+}
+
+.tag {
+  color: #ff7a18;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.about-left h1 {
+  font-size: 44px;
+  font-weight: 800;
+  margin: 20px 0;
+  color: #0f172a;
+}
+
+.highlight {
+  color: #ff7a18;
+}
+
+.light-text {
+  color: #94a3b8;
+}
+
+.main-text {
+  font-size: 16px;
+  color: #64748b;
+  margin-bottom: 40px;
+}
+
+.about-left h2 {
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.sub-text {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.pill-container {
+  margin-top: 25px;
+  display: flex;
+  gap: 20px;
+}
+
+.pill {
+  background: #f1f5f9;
+  padding: 10px 18px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* RIGHT CARD */
+.about-right {
+  width: 320px;
+  background: linear-gradient(160deg, #020617, #0f172a);
+  color: white;
+  padding: 40px;
+  border-radius: 24px;
+  position: relative;
+}
+
+.about-right h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.about-right p {
+  font-size: 14px;
+  color: #cbd5f5;
+  line-height: 1.6;
+}
+
+.floating-badge {
+  position: absolute;
+  top: -14px;
+  left: 20px;
+  background: #ffedd5;
+  color: #ff7a18;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.status {
+  display: inline-block;
+  margin-top: 25px;
+  font-size: 12px;
+  color: #22c55e;
+  font-weight: 700;
+  letter-spacing: 1px;
+}

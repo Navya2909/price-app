@@ -1,0 +1,38 @@
+<div class="auth-wrapper">
+  <div class="card">
+
+    <h1 class="logo">Buy<span>Smart</span></h1>
+
+    <h2>Welcome back.</h2>
+    <p>Enter your details to access your dashboard</p>
+
+    <label>EMAIL ADDRESS</label>
+    <input
+      type="email"
+      placeholder="name@company.com"
+      [(ngModel)]="email"
+      name="email"
+    />
+
+    <div class="row">
+      <label>PASSWORD</label>
+    </div>
+
+    <input
+      type="password"
+      placeholder="••••••••"
+      [(ngModel)]="password"
+      name="password"
+    />
+
+    <button class="primary-btn" (click)="login()">
+      Sign In →
+    </button>
+
+    <p class="switch">
+      Don’t have an account?
+      <a routerLink="/register">REGISTER</a>
+    </p>
+
+  </div>
+</div>

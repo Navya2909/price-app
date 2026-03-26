@@ -1,0 +1,67 @@
+<div class="auth-wrapper">
+  <div class="card">
+
+    <h1 class="logo">Buy<span>Smart</span></h1>
+
+    <h2>Join BuySmart.</h2>
+    <p>Start saving smarter with a new account</p>
+
+    <!-- FULL NAME -->
+    <label>FULL NAME</label>
+    <input
+      type="text"
+      placeholder="John Doe"
+      [(ngModel)]="name"
+      name="name"
+      required
+      #nameRef="ngModel"
+    />
+    <div *ngIf="nameRef.invalid && nameRef.touched" class="error">
+      Name is required
+    </div>
+
+    <!-- EMAIL -->
+    <label>EMAIL ADDRESS</label>
+    <input
+      type="email"
+      placeholder="name@company.com"
+      [(ngModel)]="email"
+      name="email"
+      required
+      email
+      #emailRef="ngModel"
+    />
+    <div *ngIf="emailRef.invalid && emailRef.touched" class="error">
+      Please enter a valid email (must include @)
+    </div>
+
+    <!-- PASSWORD -->
+    <label>PASSWORD</label>
+    <input
+      type="password"
+      placeholder="••••••••"
+      [(ngModel)]="password"
+      name="password"
+      required
+      pattern="^(?=.*[A-Z])(?=.*[a-z])(?=.*\\d)(?=.*[@$!%*?&]).{8,}$"
+      #passRef="ngModel"
+    />
+    <div *ngIf="passRef.invalid && passRef.touched" class="error">
+      Password must be at least 8 characters and include uppercase, lowercase, number, special char
+    </div>
+
+    <!-- <button
+      class="primary-btn"
+      (click)="createAccount()"
+      [disabled]="nameRef.invalid || emailRef.invalid || passRef.invalid"
+    >
+      Create Account →
+    </button> -->
+    <button
+  class="primary-btn"
+  (click)="createAccount()"
+>
+  Create Account →
+</button>
+  </div>
+</div>

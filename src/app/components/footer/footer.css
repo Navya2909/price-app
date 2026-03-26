@@ -1,0 +1,146 @@
+.footer {
+  background: radial-gradient(circle at top, #0b1020, #050714);
+  color: #cbd5e1;
+  padding: 30px 40px 20px;
+  font-family: 'Inter', sans-serif;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.3fr;
+  gap: 60px;
+}
+
+/* Brand */
+.footer-brand h2 {
+  font-size: 28px;
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+.footer-brand h2 span {
+  color: #f97316;
+}
+
+.footer-brand p {
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.footer-brand h4 {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 14px;
+}
+
+.icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: #111827;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+/* Links */
+.footer-links h4 {
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: #fff;
+  margin-bottom: 18px;
+}
+
+.sub-title {
+  font-size: 11px;
+  color: #64748b;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.footer-links a {
+  display: block;
+  margin-bottom: 12px;
+  color: #e5e7eb;
+  font-size: 14px;
+}
+
+.contact-title {
+  margin-top: 32px;
+}
+
+.email {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.email span {
+  background: #111827;
+  padding: 10px;
+  border-radius: 8px;
+  color: #f97316;
+}
+
+/* Newsletter */
+.footer-newsletter h4 {
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: #fff;
+  margin-bottom: 18px;
+}
+
+.footer-newsletter p {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.newsletter-box {
+  display: flex;
+  background: #111827;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.newsletter-box input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  padding: 14px 16px;
+  color: #fff;
+  outline: none;
+}
+
+.newsletter-box button {
+  background: #f97316;
+  border: none;
+  padding: 0 20px;
+  font-size: 18px;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Bottom */
+.footer-bottom {
+  border-top: 1px solid #111827;
+  margin-top: 60px;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.footer-bottom a {
+  margin-left: 20px;
+}

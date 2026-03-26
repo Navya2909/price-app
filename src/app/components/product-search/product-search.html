@@ -1,0 +1,72 @@
+<div class="container">
+
+  <h2>Search Product</h2>
+
+  <input
+    type="text"
+    [(ngModel)]="searchQuery"
+    placeholder="Enter product name"
+  />
+
+  <button (click)="searchProduct()">Search</button>
+
+  <div *ngIf="loading">
+    <p>Loading...</p>
+  </div>
+
+  <div *ngIf="productData">
+
+    <h3>{{ productData.productName }}</h3>
+
+    <!-- Lowest Offer -->
+    <div class="card highlight" *ngIf="productData.lowestOffer">
+      <h4>Lowest Offer</h4>
+
+      <a [href]="productData.lowestOffer.link" target="_blank">
+        <img
+          [src]="productData.lowestOffer.image"
+          width="150"
+        />
+      </a>
+
+      <p><strong>{{ productData.lowestOffer.store }}</strong></p>
+      <p>{{ productData.lowestOffer.price }}</p>
+      <p>{{ productData.lowestOffer.availability }}</p>
+      <p>⭐ {{ productData.lowestOffer.rating }}</p>
+
+      <button (click)="addToFavorites(productData.lowestOffer)">
+         ❤️ Add Fav
+      </button>
+
+      <button (click)="buyNow(productData.lowestOffer)">
+         🛒 Buy Now
+      </button>
+
+    </div>
+
+    <!-- All Stores -->
+    <div class="store-list">
+      <div class="card"
+           *ngFor="let store of productData.allStores">
+
+        <a [href]="store.link" target="_blank">
+          <img [src]="store.image" width="120" />
+        </a>
+
+        <p><strong>{{ store.store }}</strong></p>
+        <p>{{ store.price }}</p>
+        <p>{{ store.availability }}</p>
+
+        <button (click)="addToFavorites(store)">
+          ❤️ Add Fav
+        </button>
+
+        <button (click)="buyNow(store)">
+          🛒 Buy Now
+        </button>
+
+      </div>
+    </div>
+
+  </div>
+</div>

@@ -1,0 +1,185 @@
+<!-- <div class="container">
+
+  <h2>Payment Page</h2>
+
+  <div *ngIf="product">
+    <h3>{{ product.name }}</h3>
+    <p><strong>Store:</strong> {{ product.store }}</p>
+    <p><strong>Price:</strong> {{ product.price }}</p>
+    <img [src]="product.image" width="150">
+  </div>
+
+  <hr>
+
+  <form (ngSubmit)="payNow()" #paymentForm="ngForm">
+
+    <input type="text"
+           name="name"
+           [(ngModel)]="name"
+           placeholder="Name on Card"
+           required>
+
+    <br><br>
+
+    <input type="text"
+           name="cardNumber"
+           [(ngModel)]="cardNumber"
+           placeholder="Card Number"
+           required>
+
+    <br><br>
+
+    <input type="month"
+           name="expiry"
+           [(ngModel)]="expiry"
+           required>
+
+    <br><br>
+
+    <input type="password"
+           name="cvv"
+           [(ngModel)]="cvv"
+           placeholder="CVV"
+           required>
+
+    <br><br>
+
+    <button type="submit">Pay Now</button>
+
+  </form>
+
+</div> -->
+<!-- <div class="container">
+
+  <h2>Payment Page</h2>
+
+  <div *ngIf="product">
+    <h3>{{ product.name }}</h3>
+    <p><strong>Store:</strong> {{ product.store }}</p>
+    <p><strong>Price:</strong> {{ product.price }}</p>
+    <img [src]="product.image" width="150">
+  </div>
+
+  <hr>
+
+  <form (ngSubmit)="payNow()" #paymentForm="ngForm">
+
+    <input type="text"
+           name="name"
+           [(ngModel)]="name"
+           placeholder="Name on Card"
+           required>
+
+    <br><br>
+
+    <input type="text"
+           name="cardNumber"
+           [(ngModel)]="cardNumber"
+           placeholder="Card Number"
+           required>
+
+    <br><br>
+
+    <input type="month"
+           name="expiry"
+           [(ngModel)]="expiry"
+           required>
+
+    <br><br>
+
+    <input type="password"
+           name="cvv"
+           [(ngModel)]="cvv"
+           placeholder="CVV"
+           required>
+
+    <br><br>
+
+    <button type="submit">Pay Now</button>
+
+  </form>
+
+</div> -->
+
+<div class="container">
+  <h2>Payment Page</h2>
+
+  <div *ngIf="product">
+    <h3>{{ product.name }}</h3>
+    <p><strong>Store:</strong> {{ product.store }}</p>
+    <p><strong>Price:</strong> {{ product.price }}</p>
+    <img [src]="product.image" width="150">
+  </div>
+
+  <hr>
+
+  <form #paymentForm="ngForm" (ngSubmit)="payNow(paymentForm)">
+
+    <!-- Name on Card -->
+    <input
+      type="text"
+      name="name"
+      [(ngModel)]="name"
+      placeholder="Name on Card"
+      required
+      minlength="3"
+      #nameRef="ngModel"
+    >
+    <div class="error" *ngIf="nameRef.invalid && nameRef.touched">
+      Name must be at least 3 characters
+    </div>
+
+    <br><br>
+
+    <!-- Card Number -->
+    <input
+      type="text"
+      name="cardNumber"
+      [(ngModel)]="cardNumber"
+      placeholder="Card Number"
+      required
+      pattern="^[0-9]{16}$"
+      #cardRef="ngModel"
+    >
+    <div class="error" *ngIf="cardRef.invalid && cardRef.touched">
+      Card number must be exactly 16 digits
+    </div>
+
+    <br><br>
+
+    <!-- Expiry -->
+    <input
+      type="month"
+      name="expiry"
+      [(ngModel)]="expiry"
+      required
+      #expiryRef="ngModel"
+    >
+    <div class="error" *ngIf="expiryRef.invalid && expiryRef.touched">
+      Expiry date is required
+    </div>
+
+    <br><br>
+
+    <!-- CVV -->
+    <input
+      type="password"
+      name="cvv"
+      [(ngModel)]="cvv"
+      placeholder="CVV"
+      required
+      pattern="^[0-9]{3}$"
+      #cvvRef="ngModel"
+    >
+    <div class="error" *ngIf="cvvRef.invalid && cvvRef.touched">
+      CVV must be 3 digits
+    </div>
+
+    <br><br>
+
+    <button type="submit" [disabled]="paymentForm.invalid">
+      Pay Now
+    </button>
+
+  </form>
+</div>

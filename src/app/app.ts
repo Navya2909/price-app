@@ -1,12 +1,18 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { NavbarComponent } from './components/navbar/navbar';
+import { FooterComponent } from './components/footer/footer';
+// import { ProductSearchComponent } from './components/product-search/product-search';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  imports: [
+    RouterOutlet,
+    NavbarComponent,
+    FooterComponent,
+    // ProductSearchComponent
+  ]
 })
-export class App {
-  protected readonly title = signal('price-app');
-}
+export class AppComponent {}

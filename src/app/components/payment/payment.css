@@ -1,0 +1,106 @@
+/* ===== Page Background ===== */
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* ===== Main Container Card ===== */
+.container {
+  max-width: 480px;
+  margin: 70px auto;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* ===== Title ===== */
+.container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+  font-weight: 600;
+}
+
+/* ===== Product Preview ===== */
+.container h3 {
+  text-align: center;
+  margin-top: 10px;
+  color: #444;
+}
+
+.container img {
+  display: block;
+  margin: 15px auto;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.container p {
+  text-align: center;
+  margin: 5px 0;
+  color: #555;
+}
+
+/* ===== Divider ===== */
+hr {
+  margin: 25px 0;
+  border: none;
+  height: 1px;
+  background: #eee;
+}
+
+/* ===== Form Layout ===== */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== Inputs ===== */
+form input {
+  padding: 12px 18px;
+  margin-bottom: 15px;
+  border-radius: 30px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+form input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 8px rgba(102, 126, 234, 0.4);
+}
+
+/* ===== Pay Button ===== */
+form button {
+  padding: 14px;
+  border-radius: 30px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(135deg, #00b09b, #96c93d);
+  color: white;
+  transition: all 0.3s ease;
+}
+
+form button:hover {
+  transform: scale(1.07);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Fade Animation ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
